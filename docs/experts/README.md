@@ -22,3 +22,11 @@
 - **差异必须有证据**：没有截图、没有设计稿帧名的条目会被专家自己标成「待确认」，不允许凭印象报缺陷。
 - **它们不改代码、不改稿**：这是硬规则 1、2 的延伸——审查者只出问题单，改动由对应角色在自己那一侧完成。
 - 若要把专家上架到专家市场（而不是本地使用），按开放平台规范打包提交：<https://open.workbuddy.cn/docs/expert>。本目录的文本对应 `agents/*.md` 的正文，`plugin.json` 的展示字段（`displayName`、`profession`、`displayDescription` 40–50 字、`tags` 3 个、`quickPrompts` 3 个）可照文件里的「元信息」一节填写。
+
+## 专家团：把现有项目的经验与踩坑一起移植进来
+
+[expert-team.md](expert-team.md) 是专家团的整体设定，包含四层经验分流（脚本门禁 / 清单 / 坑卡 / 项目事实）、主理人与四位成员的分工、强制加载历史坑的 SOP，以及复盘入库闭环。配套的坑库与项目事实模板在 `docs/knowledge/`：
+
+- [../knowledge/pitfall-card-template.md](../knowledge/pitfall-card-template.md) —— 坑卡模板，一次一条
+- [../knowledge/pitfalls.md](../knowledge/pitfalls.md) —— 坑库索引与预防升级去向
+- [../knowledge/project-facts-template.md](../knowledge/project-facts-template.md) —— 现有小程序架构与约束事实卡

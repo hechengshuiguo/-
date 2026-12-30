@@ -14,7 +14,8 @@ miniprogram/styles/                生成产物（已提交，勿手改）
 docs/quality/README.md             角色分工、每周节奏、三条硬规则、本技术栈高风险点
 docs/quality/design-ready-checklist.md  设计准入清单（DoR）
 docs/quality/release-checklist.md       提测与发版清单（DoD）＋ 缺陷模板
-docs/experts/                      两个可直接粘贴到「创建专家」的设定文本
+docs/experts/                      两个单专家设定 + 专家团整体设定
+docs/knowledge/                    坑卡模板、坑库索引、项目事实卡模板
 ```
 
 ## 快速开始
@@ -49,6 +50,6 @@ npm run check       # 两步连跑，作为提交前与 CI 的门禁
 改 `tokens.json` → `npm run tokens` → PR 里贴对比度报告 → 设计稿同步改同名变量 → 合并。
 **禁止只在设计工具里改、也禁止只在代码里改**；两边不一致就是「设计稿是对的、页面是旧的」这类 bug 的源头。
 
-## 团队协作
+## 团队协作与经验移植
 
-见 [docs/quality/README.md](docs/quality/README.md)；专家设定见 [docs/experts/README.md](docs/experts/README.md)。
+见 [docs/quality/README.md](docs/quality/README.md)；单专家与专家团设定见 [docs/experts/README.md](docs/experts/README.md)；把现有项目的历史踩坑迁移进专家团的方法见 [docs/experts/expert-team.md](docs/experts/expert-team.md)。
