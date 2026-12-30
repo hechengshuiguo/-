@@ -1,0 +1,11 @@
+{
+  "name": "mini-program-ui-quality-gate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "原生微信小程序 UI 质量门禁：设计 token 生成、对比度校验、硬编码样式扫描、准入清单与走查专家设定",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "lint:style": "node scripts/check-hardcoded-style.mjs",
+    "check": "npm run tokens && npm run lint:style"
+  }
+}
