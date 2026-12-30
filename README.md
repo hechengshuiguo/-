@@ -2,7 +2,7 @@
 
 原生微信小程序（WXML / WXSS / JS）＋ 云开发（单云函数 + 云数据库事务）＋ 本地缓存离线队列 ＋ WechatSI 语音插件 ＋ 腾讯云 OCR（云函数侧直连）。
 
-这个仓库把「设计稿 → 代码 → 真机」里靠人盯的部分，换成 **4 道关卡 + 2 个可运行脚本 + 2 份走查专家设定**。目标不是让流程变重，而是让 UI 缺陷在成本最低的环节被拦住：改稿成本 1，开发后改成本 10，上线后改成本 100。
+这个仓库把「设计稿 → 代码 → 真机」里靠人盯的部分，换成 **4 道关卡 + 3 个可运行脚本 + 4 个单专家 + 1 个专家团**，并已导入「禾诚水果配送小程序」的 **44 张真实坑卡**。目标不是让流程变重，而是让同类缺陷在成本最低的环节被拦住：改稿成本 1，开发后改成本 10，上线后改成本 100。
 
 ## 目录
 
@@ -10,12 +10,13 @@
 design/tokens.json                 唯一事实源：颜色、字号、间距、圆角、层级、动效、对比度约束
 scripts/build-tokens.mjs           生成 tokens.wxss / tokens.js，并校验色值格式与 WCAG 对比度
 scripts/check-hardcoded-style.mjs  扫描 .wxss / .wxml 里的硬编码色值与间距
+scripts/import-dev-checklist.mjs   从真实 DEVELOPMENT.md 批量导入坑卡与索引
 miniprogram/styles/                生成产物（已提交，勿手改）
 docs/quality/README.md             角色分工、每周节奏、三条硬规则、本技术栈高风险点
 docs/quality/design-ready-checklist.md  设计准入清单（DoR）
 docs/quality/release-checklist.md       提测与发版清单（DoD）＋ 缺陷模板
-docs/experts/                      两个单专家设定 + 专家团整体设定
-docs/knowledge/                    坑卡模板、坑库索引、项目事实卡模板
+docs/experts/                      四个单专家设定 + 专家团整体设定
+docs/knowledge/                    44 张真实坑卡、坑库索引、项目事实卡、模板
 ```
 
 ## 快速开始
@@ -43,7 +44,15 @@ npm run check       # 两步连跑，作为提交前与 CI 的门禁
 | `build-tokens` | 色值格式错误、文字对比度低于 4.5:1、token 与产物不同步 | 不判断设计好不好看；不检查非文字元素对比度 |
 | `check-hardcoded-style` | `#hex`、`rgb()/rgba()`、间距/字号/行高/圆角的 px·rpx 字面量（含 WXML 内联 style） | 不查 `width/height/top/left` 等布局属性；不查 JS 里的数值 |
 
-当前 token 集：92 个变量、18 组对比度约束全部 ≥ 4.5:1。主色是生鲜类常用的墨绿 `#0B7A5A`，改主题只改 `design/tokens.json` 再跑 `npm run tokens`。
+当前 token 集：93 个变量、20 组对比度校验全部通过，已对齐现有小程序 `app.wxss` 实际配色（主色 `#0F6E56`、页面底 `#F7F6F2`）。校验同时发现原 `.muted` 色 `#888780` 仅 3.61:1 / 3.33:1，已在 token 中单列为 `--color-text-tertiary-large`，限定只用于大字号与非关键图标；小字辅助信息用 `#6E6D67`。改主题只改 `design/tokens.json` 再跑 `npm run tokens`。
+
+## 经验迁移（已完成首轮）
+
+```bash
+node scripts/import-dev-checklist.mjs --source "<项目路径>/hc-miniprogram/DEVELOPMENT.md"
+```
+
+只读原项目，生成 `docs/knowledge/cards/P-001.md` ~ `P-044.md` 与 `docs/knowledge/pitfalls.md`。随后新增的坑按 `pitfall-card-template.md` 手工填卡并追加索引；能静态检测的同时升级进脚本。
 
 ## 设计变更流程
 

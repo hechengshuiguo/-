@@ -1,39 +1,40 @@
 /* 自动生成，请勿手改。来源：design/tokens.json；重新生成：npm run tokens */
 module.exports = {
   "color": {
-    "brand": "#0B7A5A",
-    "brand-pressed": "#095E46",
-    "brand-surface": "#E8F5EF",
-    "success": "#0D7C3C",
-    "success-surface": "#EAF7F0",
-    "warning": "#B54708",
-    "warning-surface": "#FDF3E7",
-    "danger": "#CC2A1E",
-    "danger-surface": "#FDECEA",
-    "info": "#175CD3",
-    "info-surface": "#EAF1FD",
+    "brand": "#0F6E56",
+    "brand-pressed": "#0B5744",
+    "brand-surface": "#E1F5EE",
+    "success": "#0F6E56",
+    "success-surface": "#E1F5EE",
+    "warning": "#854F0B",
+    "warning-surface": "#FAEEDA",
+    "danger": "#A32D2D",
+    "danger-surface": "#FCEBEB",
+    "info": "#0C447C",
+    "info-surface": "#E6F1FB",
     "text": {
-      "primary": "#1A1A1A",
-      "secondary": "#595959",
-      "tertiary": "#6E6E6E",
-      "disabled": "#BFBFBF",
+      "primary": "#2C2C2A",
+      "secondary": "#5F5E5A",
+      "tertiary": "#6E6D67",
+      "tertiary-large": "#888780",
+      "disabled": "#B4B2A9",
       "inverse": "#FFFFFF"
     },
     "bg": {
-      "page": "#F5F6F5",
+      "page": "#F7F6F2",
       "card": "#FFFFFF",
-      "muted": "#F0F1F0",
+      "muted": "#F1EFE8",
       "mask": "rgba(0, 0, 0, 0.45)"
     },
     "border": {
-      "base": "#E5E5E5",
-      "strong": "#CCCCCC"
+      "base": "#E2E1DB",
+      "strong": "#D4D3CC"
     },
     "sync": {
-      "pending": "#B54708",
-      "syncing": "#175CD3",
-      "failed": "#CC2A1E",
-      "done": "#0F8A43"
+      "pending": "#854F0B",
+      "syncing": "#0C447C",
+      "failed": "#A32D2D",
+      "done": "#0F6E56"
     }
   },
   "font": {

@@ -1,12 +1,12 @@
-# 两个走查专家
+# 四个单专家 + 一个专家团
 
-配合 `docs/quality/` 的两份清单使用，把「靠人盯」的两次评审交给专家做第一遍，人只做复核与决策。
+配合 `docs/quality/` 的两份清单与 `docs/knowledge/` 的 44 张真实坑卡使用，把「靠人盯」的评审交给专家做第一遍，人只做复核与决策。
 
 ## 怎么创建（客户端，无需写代码）
 
 1. 左侧 **专家·技能·连接器 → 专家 → 右上角「我的专家」→「创建专家」**。
 2. 系统会进入创建对话，由内置的专家管理工具引导配置；把下面任一文件的内容**整段粘贴**进去，按提示确认即可。
-3. 名称创建后不可修改，建议就用文件里的名称：`设计准入审查官`、`UI 走查官`。
+3. 名称创建后不可修改，建议就用文件里的名称：`设计准入审查官`、`UI 走查官`、`云函数与数据审查官`、`踩坑复盘官`。
 4. 创建完成后在「我的专家」里召唤；建议先把 `docs/quality/design-ready-checklist.md` 所在目录选为任务工作空间，专家会直接读取清单原文作为唯一标准。
 
 ## 两个文件
@@ -15,6 +15,8 @@
 |---|---|---|---|---|
 | `design-dor-reviewer.md` | 设计准入审查官 | 周一设计评审前 | 页面设计稿（图或链接）+ 页面路由 | 通过/打回结论 + 缺项表 + 补齐优先级 |
 | `ui-walkthrough-expert.md` | UI 走查官 | 周三真机走查、周五回归 | 设计稿 + 真机截图（标注机型） | 按 P0–P3 排序的差异清单，只提问题不改代码 |
+| `cloud-function-reviewer.md` | 云函数与数据审查官 | 改数据层、云函数或单位口径后 | 改动文件 / diff / action 名 | 按九个不变量与坑编号给出阻断结论与核对点 |
+| `pitfall-curator.md` | 踩坑复盘官 | P0/P1 修复后、发版复盘 | 现象、复现步骤、截图或对话 | 判复发还是新坑，输出坑卡草案与预防升级去向 |
 
 ## 使用要点
 
@@ -29,4 +31,6 @@
 
 - [../knowledge/pitfall-card-template.md](../knowledge/pitfall-card-template.md) —— 坑卡模板，一次一条
 - [../knowledge/pitfalls.md](../knowledge/pitfalls.md) —— 坑库索引与预防升级去向
-- [../knowledge/project-facts-template.md](../knowledge/project-facts-template.md) —— 现有小程序架构与约束事实卡
+- [../knowledge/project-facts.md](../knowledge/project-facts.md) —— **已填充**的禾诚水果配送小程序 2.41.0 事实卡
+- [../knowledge/project-facts-template.md](../knowledge/project-facts-template.md) —— 换项目时复制使用的空模板
+- `scripts/import-dev-checklist.mjs` —— 从真实 `DEVELOPMENT.md` 批量导入坑卡的脚本
