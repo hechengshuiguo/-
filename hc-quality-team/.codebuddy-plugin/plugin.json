@@ -1,0 +1,105 @@
+{
+  "name": "hc-quality-team",
+  "version": "1.0.0",
+  "description": "Five-role quality team for the HC fresh-produce delivery mini-program: design gate, real-device walkthrough, cloud function and data review, and pitfall retrospective, driven by 44 real pitfall cards and four automated gates",
+  "author": {
+    "name": "hechengshuiguo",
+    "email": "hechengshuiguo@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/hc-quality-lead.md",
+    "./agents/design-dor-reviewer.md",
+    "./agents/ui-walkthrough-expert.md",
+    "./agents/cloud-function-reviewer.md",
+    "./agents/pitfall-curator.md"
+  ],
+  "expertType": "team",
+  "agentName": "hc-quality-lead",
+  "teamInfo": {
+    "leadAgent": "hc-quality-lead",
+    "memberAgents": [
+      "design-dor-reviewer",
+      "ui-walkthrough-expert",
+      "cloud-function-reviewer",
+      "pitfall-curator"
+    ]
+  },
+  "displayName": {
+    "en": "HC Mini Program Quality Team",
+    "zh": "小程序 UI 与经验防复发专家团"
+  },
+  "profession": {
+    "en": "HC Mini Program Quality Team",
+    "zh": "小程序 UI 与经验防复发专家团"
+  },
+  "displayDescription": {
+    "en": "Four specialists collaborate on design gate, real-device walkthrough, cloud function review and pitfall retrospective, turning past defects into executable quality gates.",
+    "zh": "四角色协作完成设计准入、真机走查、云函数审查与踩坑复盘，将历史缺陷经验转化为可执行门禁。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "00-ExpertTeam",
+  "defaultInitPrompt": {
+    "zh": "按坑库和清单审查这一页设计稿能否进入开发",
+    "en": "Review this design draft against our pitfall library and DoR checklist"
+  },
+  "members": [
+    {
+      "id": "hc-quality-lead",
+      "name": { "en": "Quality Lead", "zh": "质量统筹官" },
+      "profession": { "en": "Mini Program Quality Lead", "zh": "小程序质量统筹官" },
+      "avatar": "avatars/team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "design-dor-reviewer",
+      "name": { "en": "Design Gate Reviewer", "zh": "设计准入审查官" },
+      "profession": { "en": "Design Delivery Gate Reviewer", "zh": "设计准入审查" },
+      "avatar": "avatars/design-dor-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "ui-walkthrough-expert",
+      "name": { "en": "UI Walkthrough Reviewer", "zh": "UI 走查官" },
+      "profession": { "en": "Real-Device UI Reviewer", "zh": "真机 UI 走查与设计验收" },
+      "avatar": "avatars/ui-walkthrough-expert.png",
+      "role": "member"
+    },
+    {
+      "id": "cloud-function-reviewer",
+      "name": { "en": "Cloud Function & Data Reviewer", "zh": "云函数与数据审查官" },
+      "profession": { "en": "Cloud Function & Data Consistency Reviewer", "zh": "云函数与数据一致性审查" },
+      "avatar": "avatars/cloud-function-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "pitfall-curator",
+      "name": { "en": "Pitfall Curator", "zh": "踩坑复盘官" },
+      "profession": { "en": "Defect Retrospective & Knowledge Curator", "zh": "缺陷复盘与经验入库管理" },
+      "avatar": "avatars/pitfall-curator.png",
+      "role": "member"
+    }
+  ],
+  "plugin": "hc-quality-team",
+  "skills": [
+    "skills/ui-quality-gate"
+  ],
+  "tags": [
+    { "en": "Design Gate", "zh": "设计准入" },
+    { "en": "Real-Device Walkthrough", "zh": "真机走查" },
+    { "en": "Pitfall Retrospective", "zh": "踩坑复盘" }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按坑库和清单审查这一页设计稿能否进入开发",
+      "en": "Review this design draft against our pitfall library and DoR checklist"
+    },
+    {
+      "zh": "对比设计稿与真机截图，列出 P0–P3 差异",
+      "en": "Compare the design with real-device screenshots and list P0-P3 gaps"
+    },
+    {
+      "zh": "复盘本次改动可能触发哪些历史坑，给出预防动作",
+      "en": "Retrospect which historical pitfalls this change may trigger and propose prevention"
+    }
+  ]
+}

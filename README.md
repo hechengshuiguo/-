@@ -11,6 +11,9 @@ design/tokens.json                 唯一事实源：颜色、字号、间距、
 scripts/build-tokens.mjs           生成 tokens.wxss / tokens.js，并校验色值格式与 WCAG 对比度
 scripts/check-hardcoded-style.mjs  扫描 .wxss / .wxml 里的硬编码色值与间距
 scripts/import-dev-checklist.mjs   从真实 DEVELOPMENT.md 批量导入坑卡与索引
+scripts/validate-team-package.mjs  校验专家团包是否符合开放平台规范（29 项）
+scripts/make-avatars.mjs           生成专家团占位头像（512×512 PNG）
+hc-quality-team/                   按 expertType=team 打包的专家团（可直接 zip 上传）
 miniprogram/styles/                生成产物（已提交，勿手改）
 docs/quality/README.md             角色分工、每周节奏、三条硬规则、本技术栈高风险点
 docs/quality/design-ready-checklist.md  设计准入清单（DoR）

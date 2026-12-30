@@ -4,3 +4,4 @@ node_modules/
 .tmp/
 .workbuddy-ai/
 project.private.config.json
+dist/

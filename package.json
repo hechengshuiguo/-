@@ -6,6 +6,8 @@
   "scripts": {
     "tokens": "node scripts/build-tokens.mjs",
     "lint:style": "node scripts/check-hardcoded-style.mjs",
-    "check": "npm run tokens && npm run lint:style"
+    "check": "npm run tokens && npm run lint:style",
+    "avatars": "node scripts/make-avatars.mjs",
+    "validate:team": "node scripts/validate-team-package.mjs"
   }
 }
